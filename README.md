@@ -195,10 +195,16 @@ The rest checked out: LEGO Jurassic World (June 2015), LEGO Star Wars: TFA
 
 ## LEGO City Undercover images
 
-Screenshots are Nintendo's own, from their EU media library for the Wii U
-title. The poster is TT Games' official key art.
+Screenshots are Nintendo's own, from their EU media library for the Wii U title.
 
-That key art is 4:3, and no official 2:3 portrait poster exists for this title
-the way it does for the others, so the art is scaled to full width and padded
-top and bottom with a blue sampled from it. Swap in a proper 2:3 poster at
-`images/games/lego-city-undercover.jpg` if you find one.
+The poster is the official Wii U front cover, cropped from a box scan on the
+Internet Archive at 854x1200. It carries retail chrome (Wii U banner, ESRB
+badge, Nintendo logos) that the other seven posters don't, because no clean
+high-resolution 2:3 key art exists for this title. TT Games only publish it at
+4:3, and Nintendo only publish landscape.
+
+If you find clean 2:3 key art, drop it at `images/games/lego-city-undercover.jpg`.
+Anything 800px+ wide will stay sharp: the cards render posters at ~343x515, so
+everything is downscaled rather than blown up.
+
+
