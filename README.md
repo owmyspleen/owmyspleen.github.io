@@ -1,4 +1,4 @@
-# Portfolio — Antony Wilkinson
+# Portfolio: Antony Wilkinson
 
 A static portfolio site. Plain HTML and CSS: no build step, no dependencies,
 nothing to install or update. Edit a file, push, and the site redeploys.
@@ -13,10 +13,10 @@ The local git repo is already set up and committed. Two steps left.
 
 **1. Create the repo.** On [github.com/new](https://github.com/new):
 
-- Name: **`antonywilkinson.github.io`** — this must match your GitHub username
+- Name: **`antonywilkinson.github.io`**. This must match your GitHub username
   exactly, or GitHub won't serve it at the root.
 - Visibility: **Public** (Pages needs this on the free tier).
-- Do **not** tick "Add a README" / .gitignore / licence — this folder has them,
+- Do **not** tick "Add a README" / .gitignore / licence. This folder has them,
   and an initialised repo will reject the first push.
 
 **2. Push.** From `/Users/antony/Documents/portfolio`:
@@ -26,8 +26,8 @@ git remote add origin https://github.com/antonywilkinson/antonywilkinson.github.
 git push -u origin main
 ```
 
-That's it. For a repo named `<username>.github.io`, Pages switches itself on —
-no settings to change. Give it a minute, then open
+That's it. For a repo named `<username>.github.io`, Pages switches itself on,
+with no settings to change. Give it a minute, then open
 **<https://antonywilkinson.github.io>**.
 
 If it 404s, check **Settings → Pages** shows Source = *Deploy from a branch*,
@@ -57,7 +57,7 @@ python3 -m http.server 8000
 
 ## Adding a new title
 
-1. Duplicate `games/_TEMPLATE.html` and rename it — lowercase with hyphens,
+1. Duplicate `games/_TEMPLATE.html` and rename it, lowercase with hyphens,
    e.g. `games/my-new-game.html`. That filename becomes the web address.
 2. Open it and replace every `ALL-CAPS` placeholder. Delete any block you don't
    need (banner, gallery, trailer).
@@ -78,13 +78,13 @@ All imported from `Desktop/Personal Documents/CV : Website/site` and resized.
 | `images/games/<slug>.jpg` | Poster card on the homepage | 800×1200 (2:3 portrait) |
 | `images/screens/<slug>-1.jpg` | Wide banner at the top of the detail page | 1600×900 |
 | `images/screens/<slug>-2.jpg` onwards | Gallery on the detail page | 1600×900 |
-| `images/portrait.svg` | About page — **still a placeholder, replace me** | 800×800 square |
+| `images/portrait.svg` | About page. **Still a placeholder, replace me** | 800×800 square |
 
 The only outstanding image is your portrait. Drop a square photo in as
 `images/portrait.jpg` and change the `src` in `about.html`.
 
 Keep images under ~500KB each. GitHub Pages has a 1GB repo limit and 100GB/month
-of bandwidth — impossible to hit with a portfolio, but uncompressed 4K PNGs are
+of bandwidth. Impossible to hit with a portfolio, but uncompressed 4K PNGs are
 the one way to try.
 
 ---
@@ -96,7 +96,7 @@ a CSS panel instead of artwork.
 
 Publicly visible artwork is not public-domain artwork. Playdead owns the
 copyright on their images regardless of how widely they've been reshared, and
-there is active litigation over exactly this — a LIMBO image used on LinkedIn.
+there is active litigation over exactly this: a LIMBO image used on LinkedIn.
 Your NDA is a second, separate restriction on top of that.
 
 None of which stops you listing the role. Where you worked, your job title, and
@@ -127,24 +127,24 @@ Free on GitHub Pages; you only pay a registrar for the domain (~£10/year).
 
 ```
 .
-├── index.html              Homepage — hero + work grid
+├── index.html              Homepage: hero + work grid
 ├── about.html              Bio, skills, career, education, contact
 ├── 404.html                Shown for any bad URL
 ├── games/
 │   ├── _TEMPLATE.html      Copy this to add a title
 │   ├── reanimal.html       Tarsier Studios
-│   ├── playdead.html       Text only — no artwork, see below
+│   ├── playdead.html       Text only, no artwork. See below
 │   └── lego-*.html         Six Tt Games titles
 ├── css/style.css           All styling. Colours are variables at the top.
 ├── images/
 │   ├── games/              Poster art (800×1200)
 │   ├── screens/            Screenshots (1600×900)
-│   └── portrait.svg        About page photo — placeholder
-└── .nojekyll               Leave this alone — see below
+│   └── portrait.svg        About page photo (placeholder)
+└── .nojekyll               Leave this alone. See below
 ```
 
 **`.nojekyll`** stops GitHub Pages running the files through Jekyll, which would
-otherwise ignore any file starting with an underscore — including
+otherwise ignore any file starting with an underscore, including
 `games/_TEMPLATE.html`. Deleting it would 404 the template.
 
 ---
@@ -152,7 +152,7 @@ otherwise ignore any file starting with an underscore — including
 ## Changing the look
 
 Open `css/style.css`. Everything visual is a variable in the `:root` block at the
-top — colours, fonts, spacing, corner radius. Change `--accent` and the whole
+top: colours, fonts, spacing, corner radius. Change `--accent` and the whole
 site reskins.
 
 There is no framework and no build step, which is deliberate: nothing here can
@@ -162,7 +162,7 @@ break because a dependency updated, and it'll still work unchanged in ten years.
 
 ## Typos found while migrating
 
-Corrected here — worth fixing in the originals too, since the CV and Carbonmade
+Corrected here, but worth fixing in the originals too, since the CV and Carbonmade
 site are still the versions people are reading.
 
 - **The contact email was wrong on Carbonmade:** `antonymwilkinson@gmaill.com`

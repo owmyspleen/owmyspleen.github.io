@@ -4,7 +4,7 @@
 
      To add a new title:
        1. Duplicate this file and rename it, e.g. games/my-new-game.html
-          (lowercase, hyphens instead of spaces — this becomes the web address)
+          (lowercase, hyphens instead of spaces; this becomes the web address)
        2. Find-and-replace every ALL-CAPS placeholder below.
        3. Delete any block you don't need (banner, gallery, trailer).
        4. Add a matching card to index.html so people can find it.
@@ -13,22 +13,22 @@
        ../images/games/SLUG.jpg        poster art, 2:3 portrait (800x1200)
        ../images/screens/SLUG-1.jpg    wide banner, 16:9 (1600x900)
        ../images/screens/SLUG-2.jpg    gallery shots, 16:9
-     The poster isn't used on this page — it's the card art on the homepage.
+     The poster isn't used on this page; it's the card art on the homepage.
 
      Note the leading underscore in this filename: it marks the file as a
      template. .nojekyll in the project root is what stops GitHub Pages from
-     treating underscore-prefixed files specially — don't delete it.
+     treating underscore-prefixed files specially, so don't delete it.
      ========================================================================== -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>GAME TITLE — Antony Wilkinson</title>
+<title>GAME TITLE | Antony Wilkinson</title>
 <meta name="description" content="ONE SENTENCE ABOUT YOUR ROLE ON THIS GAME. Shows up in Google results.">
 
 <meta property="og:type" content="article">
-<meta property="og:title" content="GAME TITLE — Antony Wilkinson">
+<meta property="og:title" content="GAME TITLE | Antony Wilkinson">
 <meta property="og:description" content="ONE SENTENCE ABOUT YOUR ROLE ON THIS GAME.">
 <meta property="og:image" content="https://USERNAME.github.io/images/games/SLUG.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -53,7 +53,7 @@
 
 <main id="main">
 
-  <!-- BANNER — a wide 16:9 screenshot. The title sits on top of it.
+  <!-- BANNER: a wide 16:9 screenshot. The title sits on top of it.
        No art you can publish? Delete this whole block and add
        class="game-head--noart" to .game-head below (see playdead.html). -->
   <div class="game-hero">
@@ -82,7 +82,7 @@
       </div>
       <div>
         <dt>Employment</dt>
-        <dd>MON YEAR – MON YEAR</dd>
+        <dd>MON YEAR - MON YEAR</dd>
       </div>
       <div>
         <dt>Software</dt>
@@ -104,15 +104,15 @@
       </ul>
     </div>
 
-    <!-- GALLERY — delete if you have no screenshots. -->
+    <!-- GALLERY: delete if you have no screenshots. -->
     <ul class="gallery">
       <li><img src="../images/screens/SLUG-2.jpg" alt="GAME TITLE screenshot" loading="lazy" width="1600" height="900"></li>
       <li><img src="../images/screens/SLUG-3.jpg" alt="GAME TITLE screenshot" loading="lazy" width="1600" height="900"></li>
     </ul>
 
-    <!-- TRAILER — delete if there isn't one.
+    <!-- TRAILER: delete if there isn't one.
          To get the ID: from https://www.youtube.com/watch?v=dQw4w9WgXcQ
-         the ID is the bit after "v=" — dQw4w9WgXcQ -->
+         the ID is the bit after "v=", so dQw4w9WgXcQ -->
     <div class="embed">
       <iframe
         src="https://www.youtube-nocookie.com/embed/VIDEO_ID"

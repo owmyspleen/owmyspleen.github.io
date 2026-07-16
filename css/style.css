@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Portfolio — dark / cinematic
+   Portfolio: dark / cinematic
    Plain CSS, no build step. Edit the variables below to reskin the whole site.
    ========================================================================== */
 
@@ -102,7 +102,7 @@ a { color: inherit; }
 }
 .skip-link:focus { top: 0; }
 
-/* Focus ring — visible, on brand, never removed */
+/* Focus ring: visible, on brand, never removed */
 :focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
@@ -166,7 +166,7 @@ a { color: inherit; }
   overflow: hidden;
 }
 
-/* Soft accent bloom behind the hero — pure CSS, no image needed. */
+/* Soft accent bloom behind the hero. Pure CSS, no image needed. */
 .hero::before {
   content: "";
   position: absolute;
@@ -297,7 +297,7 @@ a { color: inherit; }
 /* Work grid ---------------------------------------------------------------- */
 
 /* Sized around the key art, which is 2:3 portrait poster art rather than
-   16:9 — four across on a desktop, two on a phone. */
+   16:9. Four across on a desktop, two on a phone. */
 .work-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr));
@@ -325,12 +325,12 @@ a { color: inherit; }
 
 .card__media {
   position: relative;
-  aspect-ratio: 2 / 3;   /* matches the poster art's native ratio — no cropping */
+  aspect-ratio: 2 / 3;   /* matches the poster art's native ratio, so no cropping */
   background: var(--bg-hover);
   overflow: hidden;
 }
 
-/* Card for work that has no usable art — e.g. an unannounced title under NDA.
+/* Card for work that has no usable art, e.g. an unannounced title under NDA.
    Draws a panel in CSS so the grid keeps its rhythm. */
 .card__media--nda {
   display: grid;
@@ -382,11 +382,6 @@ a { color: inherit; }
   border-radius: 100px;
 }
 
-.card__badge--unreleased {
-  color: var(--accent);
-  border-color: var(--accent);
-}
-
 .card__body {
   display: flex;
   flex-direction: column;
@@ -402,7 +397,7 @@ a { color: inherit; }
   text-wrap: balance;
 }
 
-/* The whole card is clickable, but only the title is a real link —
+/* The whole card is clickable, but only the title is a real link:
    keeps the tab order clean and the link text meaningful. */
 .card__title a {
   text-decoration: none;
@@ -474,7 +469,7 @@ a { color: inherit; }
   padding-bottom: 1rem;
 }
 
-/* No key art to sit on (e.g. an NDA'd project) — don't pull the title up
+/* No key art to sit on (e.g. an NDA'd project), so don't pull the title up
    under the site header. */
 .game-head--noart {
   margin-top: 0;
