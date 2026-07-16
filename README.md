@@ -136,6 +136,7 @@ Free on GitHub Pages; you only pay a registrar for the domain (~£10/year).
 │   ├── playdead.html       Text only, no artwork. See below
 │   └── lego-*.html         Seven Tt Games titles
 ├── css/style.css           All styling. Colours are variables at the top.
+├── js/lightbox.js          Click a screenshot to view it large. The only JS.
 ├── images/
 │   ├── games/              Poster art (800×1200)
 │   ├── screens/            Screenshots (1600×900)
@@ -157,6 +158,14 @@ site reskins.
 
 There is no framework and no build step, which is deliberate: nothing here can
 break because a dependency updated, and it'll still work unchanged in ten years.
+
+`js/lightbox.js` is the only JavaScript on the site. It makes the screenshots on
+a project page open large in an overlay: click one, then use the arrows or the
+left/right keys to page through, Escape or a click outside to close. It is built
+on the native `<dialog>` element, so focus handling comes from the browser.
+
+It is also entirely optional. If the script fails to load, the screenshots just
+stay inline and nothing is clickable. Nothing on the site depends on it.
 
 ---
 
