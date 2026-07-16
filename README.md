@@ -9,36 +9,31 @@ nothing to install or update. Edit a file, push, and the site redeploys.
 
 You only do this once.
 
+The local git repo is already set up and committed. Two steps left.
+
 **1. Create the repo.** On [github.com/new](https://github.com/new):
 
-- Name it **`<your-username>.github.io`** → the site lives at `https://<your-username>.github.io`
-- Or name it anything (e.g. `portfolio`) → it lives at `https://<your-username>.github.io/portfolio`
+- Name: **`antonywilkinson.github.io`** — this must match your GitHub username
+  exactly, or GitHub won't serve it at the root.
+- Visibility: **Public** (Pages needs this on the free tier).
+- Do **not** tick "Add a README" / .gitignore / licence — this folder has them,
+  and an initialised repo will reject the first push.
 
-Make it **Public** (Pages needs this on the free tier). Don't add a README —
-this folder already has one.
-
-**2. Push this folder.** From `/Users/antony/Documents/portfolio`:
+**2. Push.** From `/Users/antony/Documents/portfolio`:
 
 ```sh
-git init
-git add .
-git commit -m "Initial portfolio"
-git branch -M main
-git remote add origin https://github.com/<your-username>/<repo-name>.git
+git remote add origin https://github.com/antonywilkinson/antonywilkinson.github.io.git
 git push -u origin main
 ```
 
-**3. Turn Pages on.** In the repo: **Settings → Pages**. Under *Build and
-deployment*, set Source to **Deploy from a branch**, branch **main**, folder
-**/ (root)**. Save.
+That's it. For a repo named `<username>.github.io`, Pages switches itself on —
+no settings to change. Give it a minute, then open
+**<https://antonywilkinson.github.io>**.
 
-Wait about a minute and your site is live. Every `git push` from now on
-redeploys automatically.
+If it 404s, check **Settings → Pages** shows Source = *Deploy from a branch*,
+branch **main**, folder **/ (root)**.
 
-**4. Find and replace `USERNAME`.** Search the project for `USERNAME` and swap in
-your real GitHub username. It appears in the `og:image` / `og:url` tags that
-generate link previews on LinkedIn, Bluesky, Discord and Slack. The site works
-without this — only the preview thumbnails break.
+Every `git push` from now on redeploys automatically.
 
 ---
 
