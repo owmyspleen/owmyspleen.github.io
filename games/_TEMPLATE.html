@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<!-- ==========================================================================
+     GAME PAGE TEMPLATE
+
+     To add a new title:
+       1. Duplicate this file and rename it, e.g. games/my-new-game.html
+          (lowercase, hyphens instead of spaces — this becomes the web address)
+       2. Find-and-replace every ALL-CAPS placeholder below.
+       3. Delete any block you don't need (banner, gallery, trailer).
+       4. Add a matching card to index.html so people can find it.
+
+     Images this page expects:
+       ../images/games/SLUG.jpg        poster art, 2:3 portrait (800x1200)
+       ../images/screens/SLUG-1.jpg    wide banner, 16:9 (1600x900)
+       ../images/screens/SLUG-2.jpg    gallery shots, 16:9
+     The poster isn't used on this page — it's the card art on the homepage.
+
+     Note the leading underscore in this filename: it marks the file as a
+     template. .nojekyll in the project root is what stops GitHub Pages from
+     treating underscore-prefixed files specially — don't delete it.
+     ========================================================================== -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>GAME TITLE — Antony Wilkinson</title>
+<meta name="description" content="ONE SENTENCE ABOUT YOUR ROLE ON THIS GAME. Shows up in Google results.">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="GAME TITLE — Antony Wilkinson">
+<meta property="og:description" content="ONE SENTENCE ABOUT YOUR ROLE ON THIS GAME.">
+<meta property="og:image" content="https://USERNAME.github.io/images/games/SLUG.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- ../ because this file lives one folder down, inside games/ -->
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="wordmark" href="../index.html">Antony Wilkinson</a>
+    <nav class="nav" aria-label="Main">
+      <a href="../index.html" aria-current="page">Work</a>
+      <a href="../about.html">About</a>
+      <a href="mailto:antonymwilkinson@gmail.com">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- BANNER — a wide 16:9 screenshot. The title sits on top of it.
+       No art you can publish? Delete this whole block and add
+       class="game-head--noart" to .game-head below (see playdead.html). -->
+  <div class="game-hero">
+    <img src="../images/screens/SLUG-1.jpg" alt="GAME TITLE screenshot" width="1600" height="900">
+  </div>
+
+  <div class="wrap">
+    <div class="game-head">
+      <a class="back-link" href="../index.html">&larr; All work</a>
+      <h1 class="game-head__title">GAME TITLE</h1>
+    </div>
+
+    <!-- Fact strip. Delete any <div> you don't need. -->
+    <dl class="facts">
+      <div>
+        <dt>Role</dt>
+        <dd>YOUR ROLE</dd>
+      </div>
+      <div>
+        <dt>Studio</dt>
+        <dd>STUDIO NAME</dd>
+      </div>
+      <div>
+        <dt>Release date</dt>
+        <dd>MONTH YEAR</dd>
+      </div>
+      <div>
+        <dt>Employment</dt>
+        <dd>MON YEAR – MON YEAR</dd>
+      </div>
+      <div>
+        <dt>Software</dt>
+        <dd>ENGINE, TOOLS</dd>
+      </div>
+    </dl>
+
+    <div class="prose">
+      <p>
+        OPENING PARAGRAPH. What is the game, in one or two sentences, for
+        someone who has never heard of it? Then say what you personally owned.
+      </p>
+
+      <p>SENTENCE INTRODUCING THE LIST BELOW:</p>
+      <ul>
+        <li>A specific thing you did, and the constraint it solved.</li>
+        <li>Another one. Numbers help: team size, scope, how long it took.</li>
+        <li>Something that shipped differently than planned, and why.</li>
+      </ul>
+    </div>
+
+    <!-- GALLERY — delete if you have no screenshots. -->
+    <ul class="gallery">
+      <li><img src="../images/screens/SLUG-2.jpg" alt="GAME TITLE screenshot" loading="lazy" width="1600" height="900"></li>
+      <li><img src="../images/screens/SLUG-3.jpg" alt="GAME TITLE screenshot" loading="lazy" width="1600" height="900"></li>
+    </ul>
+
+    <!-- TRAILER — delete if there isn't one.
+         To get the ID: from https://www.youtube.com/watch?v=dQw4w9WgXcQ
+         the ID is the bit after "v=" — dQw4w9WgXcQ -->
+    <div class="embed">
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+        title="GAME TITLE trailer"
+        loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen></iframe>
+    </div>
+
+    <!-- Previous / next. Point these at your other game pages. -->
+    <nav class="pager" aria-label="Project">
+      <a class="pager__link pager__link--prev" href="OTHER-GAME.html">
+        <span class="pager__label">&larr; Previous</span>
+        <span class="pager__title">OTHER GAME TITLE</span>
+      </a>
+      <a class="pager__link pager__link--next" href="OTHER-GAME.html">
+        <span class="pager__label">Next &rarr;</span>
+        <span class="pager__title">OTHER GAME TITLE</span>
+      </a>
+    </nav>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <p class="site-footer__note">&copy; 2026 Antony Wilkinson</p>
+    <ul class="social">
+      <li><a href="mailto:antonymwilkinson@gmail.com">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/antony-wilkinson-58775031/" rel="me">LinkedIn</a></li>
+      <li><a href="https://www.mobygames.com/person/417543/antony-wilkinson/credits/" rel="me">MobyGames</a></li>
+    </ul>
+  </div>
+</footer>
+
+</body>
+</html>

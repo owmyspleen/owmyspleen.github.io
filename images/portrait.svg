@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Portrait placeholder">
+  <rect width="800" height="800" fill="#131317"/>
+  <circle cx="400" cy="330" r="112" fill="#26262e"/>
+  <path d="M400 470c-124 0-224 74-224 166v164h448V636c0-92-100-166-224-166z" fill="#26262e"/>
+  <text x="400" y="742" text-anchor="middle"
+        font-family="Menlo, Consolas, monospace" font-size="26" fill="#6a6a76">your photo here</text>
+</svg>
