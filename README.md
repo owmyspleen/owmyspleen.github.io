@@ -134,7 +134,7 @@ Free on GitHub Pages; you only pay a registrar for the domain (~£10/year).
 │   ├── _TEMPLATE.html      Copy this to add a title
 │   ├── reanimal.html       Tarsier Studios
 │   ├── playdead.html       Text only, no artwork. See below
-│   └── lego-*.html         Six Tt Games titles
+│   └── lego-*.html         Seven Tt Games titles
 ├── css/style.css           All styling. Colours are variables at the top.
 ├── images/
 │   ├── games/              Poster art (800×1200)
@@ -172,3 +172,27 @@ site are still the versions people are reading.
   project page says `REANMAL`; the CV says `REANIMIAL`. Both in the first
   bullet of the entry, i.e. the first line a reader hits.
 - The Carbonmade About text had "considering **there** place" → "their".
+
+## Release dates corrected
+
+Three dates were wrong on Carbonmade and are fixed here. Verified against
+Nintendo, THQ Nordic and Wikipedia:
+
+| Title | Carbonmade said | Actually |
+|---|---|---|
+| LEGO Movie: Videogame | February 2015 | **February 2014** (out by a year) |
+| LEGO Ninjago Movie: Videogame | October 2017 | **September 2017** (NA, 22 Sept) |
+| LEGO Dimensions: Batman Movie | January 2017 | **February 2017** (10 Feb) |
+
+The rest checked out: LEGO Jurassic World (June 2015), LEGO Star Wars: TFA
+(June 2016), LEGO The Incredibles (June 2018), REANIMAL (13 Feb 2026).
+
+## LEGO City Undercover images
+
+Screenshots are Nintendo's own, from their EU media library for the Wii U
+title. The poster is TT Games' official key art.
+
+That key art is 4:3, and no official 2:3 portrait poster exists for this title
+the way it does for the others, so the art is scaled to full width and padded
+top and bottom with a blue sampled from it. Swap in a proper 2:3 poster at
+`images/games/lego-city-undercover.jpg` if you find one.

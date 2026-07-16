@@ -457,11 +457,16 @@ a { color: inherit; }
 
 /* Game detail page --------------------------------------------------------- */
 
+/* Height is set directly rather than via aspect-ratio + max-height. That combo
+   looks reasonable but breaks: when max-height clamps the height, aspect-ratio
+   honours the ratio by shrinking the WIDTH to match, so the banner stops
+   filling the screen and leaves a gap to its right on wide viewports.
+   The image is object-fit: cover anyway, so the box needs no ratio of its own.
+   vw (not vh) so banner height tracks page width, not window height. */
 .game-hero {
   position: relative;
-  aspect-ratio: 21 / 9;
-  min-height: 320px;
-  max-height: 62vh;
+  width: 100%;
+  height: clamp(260px, 34vw, 660px);
   background: var(--bg-raised);
   overflow: hidden;
 }
