@@ -296,14 +296,29 @@ a { color: inherit; }
 
 /* Work grid ---------------------------------------------------------------- */
 
-/* Sized around the key art, which is 2:3 portrait poster art rather than
-   16:9. Four across on a desktop, two on a phone. */
+/* Key art is 2:3 portrait poster art rather than 16:9.
+
+   Column counts are explicit rather than auto-fill, because the card width has
+   to stay wide enough for the longest role ("Experienced Gameplay Designer",
+   ~214px at 0.875rem) to sit on one line. At three columns the narrowest card
+   this ever gets is ~298px, leaving ~255px of text width: enough headroom that
+   it still holds on Windows, where the system font renders wider than SF.
+   Four columns gave only 208px and wrapped it. Three also divides the nine
+   entries evenly, with no orphan on the last row. */
 .work-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr));
+  grid-template-columns: 1fr;
   gap: clamp(1rem, 2vw, 1.5rem);
   list-style: none;
   padding: 0;
+}
+
+@media (min-width: 560px) {
+  .work-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 1024px) {
+  .work-grid { grid-template-columns: repeat(3, 1fr); }
 }
 
 .card {
@@ -416,19 +431,16 @@ a { color: inherit; }
 }
 .card:hover .card__title a { color: var(--accent); }
 
-/* Most job titles fit one line, but longer ones ("Experienced Gameplay
-   Designer") wrap to two in a narrow card. Reserving the two-line case keeps
-   the blurb starting at the same height right across a row.
+/* Groups the role and studio, and carries the gap below the title.
 
-   The gap below the title lives here rather than on .card__role so this box
-   measures role + studio and nothing else:
-     role   2 lines @ 0.875rem x 1.4 = 2.45rem
-     studio margin-top               = 0.15rem
-     studio 1 line  @ 0.82rem  x 1.4 = 1.15rem
-                                     = 3.75rem */
+   This used to reserve a second line of height, because at four columns the
+   longest role wrapped and pushed its card's blurb out of line with the rest
+   of the row. The grid now guarantees every role fits on one line, so they all
+   have the same height and align on their own. If you ever add a role long
+   enough to wrap, put `min-height: 3.75rem` back here to reserve the taller
+   case, or the blurbs in that row will stop lining up. */
 .card__credits {
   margin-top: 0.55rem;
-  min-height: 3.75rem;
 }
 
 /* Role is the thing a hiring reader scans for, so it stays brightest below
