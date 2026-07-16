@@ -181,23 +181,34 @@ a { color: inherit; }
 
 .hero__inner { position: relative; }
 
+/* Not inline-flex: that turns each child into its own flex item, so a <strong>
+   plus trailing text lay out as two independent columns that wrap separately
+   rather than as one flowing line. The rule below keeps the text as normal
+   inline content and makes the leading rule an inline-block prefix, so a long
+   eyebrow wraps like a sentence. */
 .hero__eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.6rem;
   margin-bottom: 1.5rem;
   font-size: 0.75rem;
   font-weight: 600;
+  line-height: 1.7;
   letter-spacing: 0.16em;
   text-transform: uppercase;
+  text-wrap: balance;
   color: var(--accent);
 }
 
 .hero__eyebrow::before {
   content: "";
+  display: inline-block;
   width: 28px;
   height: 1px;
+  margin-right: 0.6rem;
+  vertical-align: middle;
   background: var(--accent);
+}
+
+.hero__eyebrow strong {
+  font-weight: 800;
 }
 
 .hero__title {
@@ -523,6 +534,7 @@ a { color: inherit; }
   letter-spacing: -0.03em;
   text-transform: uppercase;
   text-wrap: balance;
+  color: var(--accent);
 }
 
 .back-link {

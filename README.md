@@ -78,10 +78,7 @@ All imported from `Desktop/Personal Documents/CV : Website/site` and resized.
 | `images/games/<slug>.jpg` | Poster card on the homepage | 800×1200 (2:3 portrait) |
 | `images/screens/<slug>-1.jpg` | Wide banner at the top of the detail page | 1600×900 |
 | `images/screens/<slug>-2.jpg` onwards | Gallery on the detail page | 1600×900 |
-| `images/portrait.svg` | About page. **Still a placeholder, replace me** | 800×800 square |
-
-The only outstanding image is your portrait. Drop a square photo in as
-`images/portrait.jpg` and change the `src` in `about.html`.
+| `images/portrait.png` | About page. Cropped to a square by CSS | 592×534 |
 
 Keep images under ~500KB each. GitHub Pages has a 1GB repo limit and 100GB/month
 of bandwidth. Impossible to hit with a portfolio, but uncompressed 4K PNGs are
@@ -140,7 +137,7 @@ Free on GitHub Pages; you only pay a registrar for the domain (~£10/year).
 ├── images/
 │   ├── games/              Poster art (800×1200)
 │   ├── screens/            Screenshots (1600×900)
-│   └── portrait.svg        About page photo (placeholder)
+│   └── portrait.png        About page photo
 └── .nojekyll               Leave this alone. See below
 ```
 
